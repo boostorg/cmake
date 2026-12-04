@@ -52,7 +52,7 @@ jobs:
           - 4.4.5
           - 4.5.1
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
 
     steps:
       - uses: actions/checkout@v7
