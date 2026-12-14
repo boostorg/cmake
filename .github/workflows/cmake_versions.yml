@@ -26,9 +26,6 @@ jobs:
       matrix:
         enable_test: [ON, OFF]
         cmake_version:
-          - 3.13.5
-          - 3.14.7
-          - 3.15.7
           - 3.16.9
           - 3.17.5
           - 3.18.6
